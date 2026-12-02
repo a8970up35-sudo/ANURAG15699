@@ -1,0 +1,71 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyMF/Ij93V9N1CLnIfzdACNt",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/a8970up35-sudo/ANURAG15699/blob/main/DAY%201%20/%20DECEMBER%202%20%2C%202026%20/%20FIRST%20CODE%20\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 1,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "fJXJlHCvPsue",
+        "outputId": "79a2ee66-744d-46fd-8518-63b62042ab7a"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Client name: ANURAG YADAV '\n",
+            "Hours needed: 8000000000\n",
+            "Your rate per hour (Rs): 5678397483\n",
+            "---- QUOTE ----\n",
+            "Client: ANURAG YADAV '\n",
+            "Subtotal: Rs 4.5427179864e+19\n",
+            "GST 18%: Rs 8.17689237552e+18\n",
+            "Total: Rs 5.360407223952001e+19\n"
+          ]
+        }
+      ],
+      "source": [
+        "client = input(\"Client name: \")\n",
+        "hours = float(input(\"Hours needed: \"))\n",
+        "rate = float(input(\"Your rate per hour (Rs): \"))\n",
+        "\n",
+        "total = hours * rate\n",
+        "gst = total * 0.18\n",
+        "\n",
+        "print(\"---- QUOTE ----\")\n",
+        "print(\"Client:\", client)\n",
+        "print(\"Subtotal: Rs\", total)\n",
+        "print(\"GST 18%: Rs\", gst)\n",
+        "print(\"Total: Rs\", total + gst)"
+      ]
+    }
+  ]
+}
